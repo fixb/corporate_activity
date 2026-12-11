@@ -12,8 +12,11 @@ Open table when it `Completed` or `Lapsed`. Nothing drops silently.
 
 > **11 Dec 2026 addendum.** The 4 Dec agenda was renamed to `.pdf` and re-opened the same day: it is a one-page
 > browser print of the Outlook web view, cut off after the third paragraph. Only Safran / Theon (~€3.7bn) and the
-> Exosens speculation are readable — both added. The deal list and the 30 Nov–4 Dec calendar are missing, so the ⚠
-> flags below stand; a full save of that email (Outlook "memo style" print, as for other weeks) would resolve them.
+> Exosens speculation are readable — both added. The deal list and the 30 Nov–4 Dec calendar are missing. **Decision
+> (11 Dec): the 4 Dec week is skipped for good — no fuller copy of that email exists.** The ⚠ rows below whose events fell
+> in that week (Vesuvius PUSU, Cirsa EGM, Spire sanction / last dealing day, AUSC / JUGI dates, Berentzen expiry,
+> BioInvent) are to be archived as "dropped — outcome not sourced" at the next run unless the 18 Dec agenda or another
+> PDF mentions them.
 
 > **11 Dec 2026 note.** Weekly run from the 11 Dec BB Agenda (N. Campling) plus Bloomberg's 1 Dec November
 > deal-volume piece (F. Sahloul) and BofA's 1 Dec convertibles chartbook (macro only). **The 4 Dec agenda is in
