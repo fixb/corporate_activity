@@ -10,6 +10,11 @@ Open table when it `Completed` or `Lapsed`. Nothing drops silently.
 
 **Last rolled forward:** 11 December 2026
 
+> **11 Dec 2026 addendum.** The 4 Dec agenda was renamed to `.pdf` and re-opened the same day: it is a one-page
+> browser print of the Outlook web view, cut off after the third paragraph. Only Safran / Theon (~€3.7bn) and the
+> Exosens speculation are readable — both added. The deal list and the 30 Nov–4 Dec calendar are missing, so the ⚠
+> flags below stand; a full save of that email (Outlook "memo style" print, as for other weeks) would resolve them.
+
 > **11 Dec 2026 note.** Weekly run from the 11 Dec BB Agenda (N. Campling) plus Bloomberg's 1 Dec November
 > deal-volume piece (F. Sahloul) and BofA's 1 Dec convertibles chartbook (macro only). **The 4 Dec agenda is in
 > the folder (`2026 12 04_MnA Weekly_Bloomberg`, no `.pdf` extension) but cannot be read through the connector in
@@ -97,6 +102,8 @@ Open table when it `Completed` or `Lapsed`. Nothing drops silently.
 
 | Target | Acquirer / vehicle | Value | Status | Last verified | Source | Notes |
 |---|---|---|---|---|---|---|
+| Theon International | Safran — agreed acquisition | ~€3.7bn ($4bn) | Recommended | 11 Dec 2026 | BB Agenda 4 Dec (page 1 only) | Agreed; Safran CEO Andriès cites European defence optronics and fast-growing markets. Terms per share, structure and timetable not in the readable part of the source |
+| Exosens | Possible target — analyst speculation (Safran next?) | — | Rumoured | 11 Dec 2026 | BB Agenda 4 Dec (page 1 only) | Theon is a customer, partner and major shareholder of Exosens. OxCap (R. Smith): further consolidation highly likely; watch Exosens, Invisio, Cohort. No approach reported |
 | Melrose Industries | Advent International / Bain Capital — cash proposal | £8.7bn ($11.3bn): 700p/sh + final div up to 5.4p | Recommended | 11 Dec 2026 | BB Agenda 11 Dec | Board minded to recommend unanimously. BI (L. Midgley): ~14x 2026 / 12.4x 2027 EV/EBIT vs ~10x forward pre-proposal; aerospace peers ~21x, discount justified by Airframes execution / cash-conversion risk. Houlihan Lokey: more aerospace take-privates likely into 2027. Firm offer / timetable not yet in source |
 | M6 (Métropole Télévision) | TF1 Group — exclusive talks (seller RTL Group) | €1.9bn ($2.1bn) | Live | 11 Dec 2026 | BB Agenda 11 Dec | 36% premium to the one-month average; ~€300m annual synergies within 3 years of closing; regulatory approval needed; closing not before H2 2028. Square Global (N. Marmurek): politically sensitive timing (presidential campaign). Long-dated — minority terms for M6 holders not in source |
 | Ströer | I Squared Capital / InfraVia Capital Partners — formal cash offer | €44.75/sh (~€2.5bn) | Live | 11 Dec 2026 | BB Agenda 11 Dec | Binding agreements over 44.37% (founders); 65% minimum acceptance. BI (T. Ward): lock-up cuts execution risk after two years of false starts. Acceptance period dates not in source |
